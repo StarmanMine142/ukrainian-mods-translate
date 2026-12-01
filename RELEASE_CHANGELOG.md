@@ -2,7 +2,7 @@
 
 ### Оновлення #83
 
-Перекладено [UTDR Plushies](https://modrinth.com/mod/utdr-plushies), [Iron's Gems 'n Jewelry](https://modrinth.com/mod/irons-jewelry)
+Перекладено [UTDR Plushies](https://modrinth.com/mod/utdr-plushies), [Iron's Gems 'n Jewelry](https://modrinth.com/mod/irons-jewelry), [Mob Compack](https://modrinth.com/mod/mob-compack), [Mo'Rafts](https://modrinth.com/mod/morafts), [Cheesus](https://modrinth.com/mod/cheesus)
 
 Оновлено і покращено переклад [Iron's Spells 'n Spellbooks](https://modrinth.com/mod/irons-spells-n-spellbooks)
 

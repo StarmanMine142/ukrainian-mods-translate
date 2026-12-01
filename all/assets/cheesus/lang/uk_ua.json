@@ -1,0 +1,90 @@
+{
+	"block.cheesus.cheese_strainer":"Сито для сиру",
+	"block.cheesus.cheese_cover":"Сирний ковпак",
+	
+	"block.cheesus.cheese":"Сир",
+	"block.cheesus.altitude_cheese":"Високогірський сир",
+	"block.cheesus.blue_mold_cheese":"Сир з блакитною пліснявою",
+	"block.cheesus.diabolical_cheese":"Диявольський сир",
+	"block.cheesus.grey_cheese":"Сірий сир",
+	"block.cheesus.white_mold_cheese":"Сир з білою пліснявою",
+	"block.cheesus.silent_cheese":"Мовчазний сир",
+	"block.cheesus.cheesecake":"Чизкейк",
+
+	"item.cheesus.cheese_slice":"Шматок сиру",
+	"item.cheesus.altitude_cheese_slice":"Шматок високогірського сиру",
+	"item.cheesus.blue_mold_cheese_slice":"Шматок сиру з блакитною пліснявою",
+	"item.cheesus.diabolical_cheese_slice":"Шматок диявольського сиру",
+	"item.cheesus.grey_cheese_slice":"Шматок сірого сиру",
+	"item.cheesus.white_mold_cheese_slice":"Шматок сиру з білою пліснявою",
+	"item.cheesus.silent_cheese_slice":"Шматок мовчазного сиру",
+	"item.cheesus.cheesecake_slice":"Шматок чизкейку",
+
+	"item.cheesus.baked_cheese": "Приготований сир",
+	"item.cheesus.cheese_bread": "Сирний хліб",
+	"item.cheesus.cheese_from_hell": "Сир з пекла",
+	"item.cheesus.cheese_fondue": "Сир Фондю",
+	"item.cheesus.graukas_soup": "Суп Граукаса",
+	"item.cheesus.scalloped_potato": "Картопляна запіканка",
+	"item.cheesus.cheese_sun": "Сирне сонце",
+	"item.cheesus.scrambled_eggs": "Яєчня-бовтанка",
+
+	"item.cheesus.savoury_pasta": "Пікантна паста",
+	"item.cheesus.gourmet_cheese": "Вишуканий сир",
+	"item.cheesus.lasagna": "Лазанья",
+
+	"effect.cheesus.muted_effect": "Приглушення",
+
+    "item.minecraft.potion.effect.silent_potion": "Зілля тиші",
+    "item.minecraft.splash_potion.effect.silent_potion": "Вибухове зілля тиші",
+    "item.minecraft.lingering_potion.effect.silent_potion": "Осідальне зілля тиші",
+    "item.minecraft.tipped_arrow.effect.silent_potion": "Стріла тиші",
+
+    "item.minecraft.potion.effect.long_silent_potion": "Зілля тиші",
+    "item.minecraft.splash_potion.effect.long_silent_potion": "Вибухове зілля тиші",
+    "item.minecraft.lingering_potion.effect.long_silent_potion": "Осідальне зілля тиші",
+    "item.minecraft.tipped_arrow.effect.long_silent_potion": "Стріла тиші",
+
+	"advancements.husbandry.cheese_root.title": "Отримання сиру",
+	"advancements.husbandry.cheese_root.description": "Зробіть свій перший сир, згорнувши молоко у ситі для сиру",
+
+	"advancements.husbandry.white_moldy.title": "Біла пліснява",
+	"advancements.husbandry.white_moldy.description": "Залиште головку сиру дозрівати в темряві",
+
+	"advancements.husbandry.blue_moldy.title": "Блакитна пліснява",
+	"advancements.husbandry.blue_moldy.description": "Устроміть меч у сир, щоб на ньому почала рости благородна пліснява",
+
+	"advancements.husbandry.diabolical_cheese.title": "Ну й чортівщина!",
+	"advancements.husbandry.diabolical_cheese.description": "Доставте сир у найгарячіший із усіх світів",
+
+	"advancements.husbandry.altitude_cheese.title": "Смак на висоті",
+	"advancements.husbandry.altitude_cheese.description": "Дайте головці сиру ввібрати свіже гірське повітря",
+
+	"advancements.husbandry.grey_cheese.title": "Двічі відціджений",
+	"advancements.husbandry.grey_cheese.description": "Відцідіть сир за допомогою сита для сиру",
+
+	"advancements.husbandry.silent_cheese.title": "Моторошне визрівання",
+	"advancements.husbandry.silent_cheese.description": "Залиште сир там, де на нього впливатимуть скалк і темрява",
+
+	"jei.cheesus.info.cheese_strainer": "Вилийте три відра молока в сирний фільтр і зачекайте: молоко поступово згортається, перетворюючись на головку сиру.\n\nВідро води повільно промиває фільтр.\n\nКомпаратори визначають ступінь заповнення, роздавальники можуть встановлювати фільтр і наповнювати його, а поршні здатні його зруйнувати.",
+	"jei.cheesus.info.cheese_cover": "Використайте предмет на сирному ковпаку, щоб розмістити його для огляду. Натисніть ПКМ, утримуючи Shift порожньою рукою, щоб повернути предмет, який знаходиться під ковпаком.",
+	"jei.cheesus.info.cheese": "Розміщений сир можна їсти поступово, шматок за шматком.\n\nЙого також можна встановлювати за допомогою роздавачів і ламати поршнями.",
+
+	"jei.cheesus.category.straining": "Проціджування сиру",
+	"jei.cheesus.straining.collect": "Використовуйте сито, щоб забрати готовий сир",
+	"jei.cheesus.straining.time": "Поступово згортається з часом",
+
+	"jei.cheesus.category.ripening": "Дозрівання сиру",
+	"jei.cheesus.ripening.place": "Помістіть сюди цілу головку сиру",
+	"jei.cheesus.ripening.time": "Поступово дозріває з часом",
+	"jei.cheesus.ripening.altitude": "Верхній світ, висота понад 150",
+	"jei.cheesus.ripening.white_mold": "Верхній світ, рівень освітлення 4 або нижче",
+	"jei.cheesus.ripening.white_mold.biome": "не в біомі темних глибин",
+	"jei.cheesus.ripening.silent": "Темні глибини, висота нижче 0",
+	"jei.cheesus.ripening.diabolical": "У Незері",
+	"jei.cheesus.ripening.blue_mold": "Ударте мечем",
+
+    "itemGroup.cheesus_tab":"Cheesus",
+
+  "fml.menu.mods.info.description.cheesus": "Цей мод додає СИР."
+}
