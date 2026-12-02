@@ -1,0 +1,13 @@
+{
+  "block.twilight_lootr.boss_chest": "Скриня боса",
+  "twilight_lootr.advancements.1boss_chest.description": "Відкрийте сутінкову скриню зі здобиччю боса!",
+  "twilight_lootr.advancements.1boss_chest.title": "Босування",
+  "twilight_lootr.boss_chest.ineligible": "Ви не маєте права відкрити це вмістище.",
+  "twilight_lootr.configuration.decay_time": "Час зникання",
+  "twilight_lootr.configuration.decay_time.tooltip": "Час у тактах від моменту появи скрині боса до її зникнення.",
+  "twilight_lootr.configuration.enable_decay": "Увімкнути зникання",
+  "twilight_lootr.configuration.enable_decay.tooltip": "Якщо ввімкнено, скрині босів починають зникати одразу після появи. Після завершення часу зникнення вони будуть знищені.",
+  "twilight_lootr.configuration.general": "Загальні",
+  "twilight_lootr.configuration.title": "Twilight Lootr",
+  "fml.menu.mods.info.description.twilight_lootr": "Створює скриню боса з екземплярною здобиччю для кожного, хто брав участь у вбивстві."
+}
