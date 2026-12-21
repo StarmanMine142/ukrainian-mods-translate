@@ -39,7 +39,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish to Modrinth
-        uses: modrinth/publish-mc-action@v2
+        uses: Kir-Antipov/publish-mc-action@v2
         with:
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           project-id: JRx4ful7
