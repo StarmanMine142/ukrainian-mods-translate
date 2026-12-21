@@ -15,7 +15,7 @@ jobs:
 
       - name: Create ZIP archive
         run: |
-          zip -r ukrainian-mods-translate.zip all/
+          (cd all && zip -r ../ukrainian-mods-translate.zip .)
 
       - name: Read CHANGELOG
         id: changelog
